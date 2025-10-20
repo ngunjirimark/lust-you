@@ -1,0 +1,7 @@
+total 4
+drwxr-xr-x 3 root root   29 Oct 11 06:07 .
+drwxr-xr-x 6 root root  130 Oct 11 06:24 ..
+drwxr-xr-x 8 root root 4096 Oct 11 07:17 LustYou
+total 0
+drwxr-xr-x 2 root root   6 Oct 11 06:02 .
+drwxr-xr-x 6 root root 130 Oct 11 06:24 ..

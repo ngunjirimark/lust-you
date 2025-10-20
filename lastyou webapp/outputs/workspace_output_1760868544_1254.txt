@@ -1,0 +1,9 @@
+total 12
+drwxr-xr-x 6 root root  130 Oct 11 06:24 .
+drwxr-xr-x 4 root root   63 Oct 19 10:08 ..
+-rw-r--r-- 1 root root 6123 Oct 11 06:24 README.md
+drwxr-xr-x 6 root root  146 Oct 11 07:12 backend
+drwxr-xr-x 2 root root    6 Oct 11 06:02 frontend
+drwxr-xr-x 3 root root   29 Oct 11 06:07 mobile
+-rw-r--r-- 1 root root  247 Oct 11 06:03 package.json
+drwxr-xr-x 2 root root    6 Oct 11 06:02 shared

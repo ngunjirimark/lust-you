@@ -1,0 +1,24 @@
+total 596
+drwxr-xr-x   8 root root   4096 Oct 11 07:17 .
+drwxr-xr-x   3 root root     29 Oct 11 06:07 ..
+drwxr-xr-x   2 root root     28 Oct 11 06:07 .bundle
+-rw-r--r--   1 root root     64 Oct 11 06:07 .eslintrc.js
+-rw-r--r--   1 root root    141 Oct 11 06:07 .prettierrc.js
+-rw-r--r--   1 root root      3 Oct 11 06:07 .watchmanconfig
+-rw-r--r--   1 root root    265 Oct 11 06:12 App.js
+-rw-r--r--   1 root root   2605 Oct 11 06:07 App.tsx
+-rw-r--r--   1 root root    204 Oct 11 06:07 Gemfile
+-rw-r--r--   1 root root   3080 Oct 11 06:07 README.md
+drwxr-xr-x   2 root root     34 Oct 11 06:07 __tests__
+drwxr-xr-x   5 root root    184 Oct 11 07:38 android
+-rw-r--r--   1 root root     52 Oct 11 06:07 app.json
+-rw-r--r--   1 root root     77 Oct 11 06:07 babel.config.js
+-rw-r--r--   1 root root    183 Oct 11 06:07 index.js
+drwxr-xr-x   5 root root    123 Oct 11 06:07 ios
+-rw-r--r--   1 root root     48 Oct 11 06:07 jest.config.js
+-rw-r--r--   1 root root    302 Oct 11 06:07 metro.config.js
+drwxrwxr-x 617 root root  20480 Oct 11 07:25 node_modules
+-rw-r--r--   1 root root 508387 Oct 11 07:25 package-lock.json
+-rw-r--r--   1 root root   1336 Oct 11 06:16 package.json
+drwxr-xr-x   6 root root     90 Oct 11 06:12 src
+-rw-r--r--   1 root root     56 Oct 11 06:07 tsconfig.json

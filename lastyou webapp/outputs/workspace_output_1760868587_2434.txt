@@ -1,0 +1,7 @@
+total 4
+drwxr-xr-x 6 root root   90 Oct 11 06:12 .
+drwxr-xr-x 8 root root 4096 Oct 11 07:17 ..
+drwxr-xr-x 2 root root   28 Oct 11 06:09 context
+drwxr-xr-x 2 root root   29 Oct 11 06:12 navigation
+drwxr-xr-x 2 root root  123 Oct 11 06:12 screens
+drwxr-xr-x 2 root root   37 Oct 11 06:08 services

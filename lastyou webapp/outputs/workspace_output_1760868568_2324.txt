@@ -1,0 +1,9 @@
+src/services/api.js
+src/services/socket.js
+src/context/AuthContext.js
+src/screens/LoginScreen.js
+src/screens/RegisterScreen.js
+src/screens/DiscoverScreen.js
+src/screens/MatchesScreen.js
+src/screens/ChatScreen.js
+src/navigation/AppNavigator.js

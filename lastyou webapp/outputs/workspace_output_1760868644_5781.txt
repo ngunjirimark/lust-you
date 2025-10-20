@@ -1,0 +1,27 @@
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: frontend@0.0.0
+npm error Found: react@19.2.0
+npm error node_modules/react
+npm error   react@"^19.1.1" from the root project
+npm error   peer react@"16.8.0  || >=17.0.0 || >=18.0.0" from @react-spring/native@9.7.5
+npm error   node_modules/@react-spring/native
+npm error     peerOptional @react-spring/native@"^9.5.5" from react-tinder-card@1.6.4
+npm error     node_modules/react-tinder-card
+npm error       react-tinder-card@"*" from the root project
+npm error   2 more (react-native, react-dom)
+npm error
+npm error Could not resolve dependency:
+npm error peer react@"^16.8.0 || ^17.0.0 || ^18.0.0" from react-tinder-card@1.6.4
+npm error node_modules/react-tinder-card
+npm error   react-tinder-card@"*" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /root/.npm/_logs/2025-10-19T10_10_44_906Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /root/.npm/_logs/2025-10-19T10_10_44_906Z-debug-0.log
